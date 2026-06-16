@@ -1,0 +1,16 @@
+C:\Users\zjian\Desktop\代码与原理图\zjc\CRAWLER\src\main\java\com\crawler\CrawlerMain.java
+C:\Users\zjian\Desktop\代码与原理图\zjc\CRAWLER\src\main\java\com\crawler\entity\Article.java
+C:\Users\zjian\Desktop\代码与原理图\zjc\CRAWLER\src\main\java\com\crawler\entity\CrawlSource.java
+C:\Users\zjian\Desktop\代码与原理图\zjc\CRAWLER\src\main\java\com\crawler\entity\DeepCrawlConfig.java
+C:\Users\zjian\Desktop\代码与原理图\zjc\CRAWLER\src\main\java\com\crawler\entity\ExtractionRule.java
+C:\Users\zjian\Desktop\代码与原理图\zjc\CRAWLER\src\main\java\com\crawler\gui\CrawlerGUI.java
+C:\Users\zjian\Desktop\代码与原理图\zjc\CRAWLER\src\main\java\com\crawler\storage\DBUtil.java
+C:\Users\zjian\Desktop\代码与原理图\zjc\CRAWLER\src\main\java\com\crawler\storage\FileStorage.java
+C:\Users\zjian\Desktop\代码与原理图\zjc\CRAWLER\src\main\java\com\crawler\util\AntiCrawlUtil.java
+C:\Users\zjian\Desktop\代码与原理图\zjc\CRAWLER\src\main\java\com\crawler\util\ConfigUtil.java
+C:\Users\zjian\Desktop\代码与原理图\zjc\CRAWLER\src\main\java\com\crawler\util\CrawlEngine.java
+C:\Users\zjian\Desktop\代码与原理图\zjc\CRAWLER\src\main\java\com\crawler\util\HtmlParser.java
+C:\Users\zjian\Desktop\代码与原理图\zjc\CRAWLER\src\main\java\com\crawler\util\HttpCrawler.java
+C:\Users\zjian\Desktop\代码与原理图\zjc\CRAWLER\src\main\java\com\crawler\util\MultiSourceConfig.java
+C:\Users\zjian\Desktop\代码与原理图\zjc\CRAWLER\src\main\java\com\crawler\util\PageAnalyzer.java
+C:\Users\zjian\Desktop\代码与原理图\zjc\CRAWLER\src\main\java\com\crawler\util\UrlUtil.java
